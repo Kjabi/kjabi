@@ -77,8 +77,14 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Kjabi&show_icons=true&bg_color=0d1117&title_color=2dd4bf&icon_color=38bdf8&text_color=e2e8f0&border_color=1e293b" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kjabi&layout=compact&bg_color=0d1117&title_color=2dd4bf&text_color=e2e8f0&border_color=1e293b" alt="Top Languages" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kjabi&theme=tokyonight" alt="Profile Details" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kjabi&theme=tokyonight" alt="GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kjabi&theme=tokyonight" alt="Repos Per Language" />
 </div>
 
 <br/>
@@ -87,11 +93,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kjabi&background=0d1117&ring=2dd4bf&fire=38bdf8&currStreakLabel=2dd4bf&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&border=1e293b" alt="GitHub Streak" />
 </div>
 
-<br/>
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kjabi&bg_color=0d1117&color=2dd4bf&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
-</div>
 
 ---
 
