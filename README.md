@@ -42,6 +42,9 @@
 | Project | Stack | What It Does |
 | :--- | :--- | :--- |
 | 🩺 [**Vitiligo AI Screening & RAG Portal**](https://github.com/Kjabi/vitiligo) | `PyTorch` `EfficientNetB0` `FastAPI` `Groq` `RAG` | Clinical screening portal with QA/OOD skin gate, $\tau=0.75$ deferral, Grad-CAM heatmaps & live MedlinePlus/Wikipedia RAG chatbot |
+| 📑 [**AI Resume Analyzer & Critique**](https://github.com/Kjabi/resumeanalyze) | `Streamlit` `PyPDF2` `OpenAI` | AI-powered PDF resume analysis and tailored feedback web application |
+| 🎨 [**Kolam Pattern AI (SIH)**](https://github.com/Kjabi/kolamSIH) | `OpenCV` `Scikit-learn` `SVM` | Smart India Hackathon system for Kolam pattern classification & mathematical recreation |
+| 🤖 [**LangGraph ReAct AI Agent**](https://github.com/Kjabi/chatbot) | `LangGraph` `LangChain` `LLM` | Tool-calling ReAct AI agent with OpenRouter/OpenAI integration |
 | 📈 [**HengSeng-KRX Sentiment Agent**](https://github.com/Kjabi/hengseng-krx-sentiment-agent) | `Python` `Agents` `NLP` | Agentic market sentiment analysis pipeline across Hang Seng & KRX equities |
 | 🧵 [**Embroidery Billing Software**](https://github.com/Kjabi/embroidery-billing-software) | `Full-Stack` `SQL` `UI` | Production billing, order tracking, and business management system |
 | 🔗 [**LangChain & RAG Systems**](https://github.com/Kjabi/langchain) | `LangChain` `Python` `RAG` | Modular LLM orchestration and retrieval-augmented Q&A workflows |
