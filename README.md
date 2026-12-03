@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2942,50:0d9488,100:38bdf8&height=210&section=header&text=K.%20J.%20Abisheek&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Medical%20Imaging%20%E2%80%A2%20RAG%20%E2%80%A2%20Flutter&descSize=18&descAlignY=62" alt="Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2942,50:0d9488,100:38bdf8&height=210&section=header&text=K.%20J.%20Abisheek&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%2B%20Data%20Science%20Engineer%20%7C%20Medical%20Imaging%20%E2%80%A2%20RAG%20%E2%80%A2%20Flutter&descSize=18&descAlignY=62" alt="Header" />
 
 <!-- Typing Animation -->
 <a href="https://github.com/Kjabi">
